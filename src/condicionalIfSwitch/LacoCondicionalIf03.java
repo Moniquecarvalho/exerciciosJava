@@ -1,4 +1,4 @@
-package desafio02If;
+package condicionalIfSwitch;
 
 import java.util.Scanner;
 
